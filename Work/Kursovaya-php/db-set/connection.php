@@ -1,0 +1,7 @@
+<?php
+$dbSetup = "mysql:host=localhost;dbname=3419-1work;charset=utf8";
+$dbLogin = "root";
+$dbPass = "";
+$dbErrMode = [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION];
+$conn = new PDO($dbSetup, $dbLogin, $dbPass, $dbErrMode);
+?>

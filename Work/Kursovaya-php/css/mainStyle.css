@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: Arial;
+}
+
+body{
+    max-width: 100vw;
+    width: 100%;
+    min-width: 300px;
+}
+
+.container{
+    height: 100vh;
+    max-width: 100vw;
+    width: 100%;
+    min-width: 300px;
+    display: grid;
+    grid-template-columns: 1fr 250px;
+    grid-template-rows: 75px 1fr 100px;
+    grid-template-areas: 
+    "h h"
+    "m sd"
+    "f f";
+}
+
+header, main, .sidebar, footer{
+    border: 1px solid;
+    gap: 5px;
+}
+
+header{
+    grid-area: h;
+    background-color: lightskyblue;
+    display: flex;
+    align-content: center;
+    max-width: 100vw;
+    width: 100%;
+    min-width: 300px;
+    justify-content: space-between;
+}
+
+.logo{
+    display: flex;
+    width: 70px;
+    align-self: center;
+    padding-left: 5px;
+}
+
+nav{
+    display: flex;
+    min-height: 75px;
+    max-height: 300px;
+    min-width: 100px;
+    width: 100%;
+    max-width: 250px;
+    height: 35px;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 5px;
+}
+
+nav .button{
+    height: 35px;
+    background-color: lightskyblue;
+    color: white;
+    font-weight: 300;
+    font-size: larger;
+    border: 0;
+    transition: 0.5s;
+}
+
+nav .button:hover{
+    height: 35px;
+    background-color: lightskyblue;
+    color: rgb(0, 0, 0);
+    font-weight: 300;
+    font-size: larger;
+    border: 0;
+    transition: 0.5s;
+}
+
+main{
+    grid-area: m;
+}
+
+.SomeTextBox{
+    padding-top: 10px;
+}
+
+.sidebar{
+    grid-area: sd;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav .buttonPersonalCab{
+    height: 35px;
+    width: 170px;
+    background-color: lightskyblue;
+    color: white;
+    font-weight: 300;
+    font-size: larger;
+    border: 0;
+    padding-right: 5px;
+}
+
+
+
+.sidebar .button{
+    height: 35px;
+    width: 240px;
+    background-color: lightskyblue;
+    color: white;
+    font-weight: 300;
+    font-size: larger;
+    border: 0;
+}
+
+.button:hover, .buttonPersonalCab:hover{
+    color: rgb(87, 87, 87);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+footer{
+    grid-area: f;
+    background-color: lightskyblue;
+}
